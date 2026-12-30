@@ -1,1 +1,10 @@
-.env 
+# Sensitive user data
+users.json
+
+# Dependencies
+node_modules/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
